@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MistaProject2</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styleproject2.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <img src="logo.png" alt="SM Logo" class="logo-img">
+                <span class="site-title">WELCOME TO MY PAGE</span>
+            </div>
+            <nav>
+                <a href="MistaAboutMe.html" class="nav-link"><i class="fas fa-user"></i> ABOUT ME</a>
+                <a href="MistaProject1.html" class="nav-link active"><i class="fas fa-folder-open"></i> PROJECTS</a>
+                <a href="MistaContacts.html" class="nav-link"><i class="fas fa-phone-alt"></i> CONTACTS</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="about-title-bar">
+        <div class="about-title-bar-inner">
+            <h1 class="about-me-title">Projects</h1>
+        </div>
+    </div>
+
+    <main class="site-main">
+        <div class="main-inner">
+            <div class="about-card">
+                <aside class="sidebar">
+                    <button type="button" class="side-btn" onclick="window.location.href='MistaProject1.html'"> Project 1
+                    </button>
+                    <button type="button" class="side-btn active"> Project 2
+                    </button>
+                </aside>
+
+                <section class="content-area">
+                    <div class="text-content">
+                        <div class="bio-copy">
+                            <p>This project is a short film portraying the life and legacy of <strong>José Rizal</strong>, highlighting his contributions to Philippine history and national identity. Through scriptwriting, filming, and editing, we brought key moments of his life to life in an engaging and educational way. This project showcases my skills in creativity, teamwork, and multimedia production.</p>
+                        </div>
+
+                        <h3 class="pictures-heading">Pictures of the project</h3>
+
+                        <div class="project-gallery">
+                            <img src="project2-1.jpg" alt="Project 2 Image 1" class="project-img" onclick="openZoom(this)">
+                            <img src="project2-2.jpg" alt="Project 2 Image 2" class="project-img" onclick="openZoom(this)">
+                            <img src="project2-3.jpg" alt="Project 2 Image 3" class="project-img" onclick="openZoom(this)">
+                        </div>
+
+                        <!-- Zoom Modal -->
+                        <div id="zoomModal" class="zoom-modal" onclick="closeZoom()">
+                            <span class="close-zoom">&times;</span>
+                            <img class="zoom-img" id="zoomImg">
+                        </div>
+
+                        <div class="button-wrapper">
+                            <button type="button" class="back-btn" onclick="window.location.href='MistaAboutMe.html'">← Return</button>
+                            <button type="button" class="proceed-btn" onclick="window.location.href='MistaContacts.html'">Proceed <span class="proceed-arrow" aria-hidden="true">→</span></button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sandrel Mista • Built with passion and purpose</p>
+    </footer>
+
+</body>
+
+<script>
+function openZoom(img) {
+    document.getElementById('zoomModal').style.display = 'block';
+    document.getElementById('zoomImg').src = img.src;
+}
+
+function closeZoom() {
+    document.getElementById('zoomModal').style.display = 'none';
+}
+
+// Close modal when ESC key is pressed
+document.addEventListener('keydown', function(event) {
+    if (event.key === 'Escape') {
+        closeZoom();
+    }
+});
+</script>
+
+</html>

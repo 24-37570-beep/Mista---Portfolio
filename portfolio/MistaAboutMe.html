@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MistaAboutMe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styleaboutme.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <img src="logo.png" alt="SM Logo" class="logo-img">
+                <span class="site-title">WELCOME TO MY PAGE</span>
+            </div>
+            <nav>
+                <a href="#" class="nav-link active"><i class="fas fa-user"></i> ABOUT ME</a>
+                <a href="MistaProject1.html" class="nav-link"><i class="fas fa-folder-open"></i> PROJECTS</a>
+                <a href="MistaContacts.html" class="nav-link"><i class="fas fa-phone-alt"></i> CONTACTS</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="about-title-bar">
+        <div class="about-title-bar-inner">
+            <h1 class="about-me-title">About Me</h1>
+        </div>
+    </div>
+
+    <main class="site-main">
+        <div class="main-inner">
+            <div class="about-card">
+                <aside class="sidebar">
+                    <button type="button" class="side-btn active">
+                        <i class="fas fa-user-circle"></i> Biography
+                    </button>
+                    <button type="button" class="side-btn" onclick="window.location.href='MistaSkills.html'">
+                        <i class="fas fa-star"></i> Skills
+                    </button>
+                    <button type="button" class="side-btn" onclick="window.location.href='MistaCertificate.html'">
+                        <i class="fas fa-certificate"></i> Certificates
+                    </button>
+                </aside>
+
+                <section class="content-area">
+                    <div class="profile-img">
+                        <img src="profile.jpg" alt="Sandrel Mista" class="profile-img" onclick="openZoom(this)">
+                    </div>
+
+                    <div class="text-content">
+                        <h2 class="bio-heading">Hi! I am Sandrel Mista</h2>
+
+                        <div class="bio-copy">
+                            <p>I am an independent and hardworking individual who takes pride in being reliable and committed to everything I do. I approach challenges with strength, determination, and a willingness to grow, always striving to give my best in every task.</p>
+                            <p>I value generosity and help others whenever I can, while staying focused on achieving my goals. Guided by perseverance and responsibility, I continue to improve both personally and creatively, aiming to make a meaningful impact through my work.</p>
+                        </div>
+
+                        <div class="button-wrapper">
+                            <button type="button" class="proceed-btn" onclick="window.location.href='MistaProject1.html'">Proceed <span class="proceed-arrow" aria-hidden="true">→</span></button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sandrel Mista • Built with passion and purpose</p>
+    </footer>
+
+    <!-- Zoom Modal -->
+    <div id="zoomModal" class="zoom-modal" onclick="closeZoom()">
+        <span class="close-zoom">&times;</span>
+        <img class="zoom-img" id="zoomImg">
+    </div>
+
+</body>
+
+<script>
+function openZoom(img) {
+    document.getElementById('zoomModal').style.display = 'block';
+    document.getElementById('zoomImg').src = img.src;
+}
+
+function closeZoom() {
+    document.getElementById('zoomModal').style.display = 'none';
+}
+
+// Close modal when ESC key is pressed
+document.addEventListener('keydown', function(event) {
+    if (event.key === 'Escape') {
+        closeZoom();
+    }
+});
+</script>
+
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MistaContacts</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="stylecontacts.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <img src="logo.png" alt="SM Logo" class="logo-img">
+                <span class="site-title">WELCOME TO MY PAGE</span>
+            </div>
+            <nav>
+                <a href="MistaAboutMe.html" class="nav-link"><i class="fas fa-user"></i> ABOUT ME</a>
+                <a href="MistaProject1.html" class="nav-link"><i class="fas fa-folder-open"></i> PROJECTS</a>
+                <a href="#" class="nav-link active"><i class="fas fa-phone-alt"></i> CONTACTS</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="about-title-bar">
+        <div class="about-title-bar-inner">
+            <h1 class="about-me-title">Contacts</h1>
+        </div>
+    </div>
+
+    <main class="site-main">
+        <div class="main-inner">
+            <section class="contacts-wrap" aria-label="Contacts">
+                <div class="contacts-card">
+                    <div class="contacts-panel contacts-panel--left">
+                        <div class="panel-heading">
+                            <i class="fas fa-user panel-icon" aria-hidden="true"></i>
+                            <h2 class="panel-title">Get to know more about me!</h2>
+                        </div>
+
+                        <p class="panel-subtitle">
+                            Feel free to reach out to me through one<br>
+                            of the following methods:
+                        </p>
+
+                        <div class="contact-items" role="list">
+                            <div class="contact-item" role="listitem">
+                                <i class="fas fa-user-circle" aria-hidden="true"></i>
+                                <div class="contact-item-text">
+                                    <div class="contact-item-title">Sandrel Mista</div>
+                                    <div class="contact-item-sub">24-37570@g.batstate-u.edu.ph</div>
+                                </div>
+                            </div>
+
+                            <div class="contact-item" role="listitem">
+                                <i class="fas fa-phone" aria-hidden="true"></i>
+                                <div class="contact-item-text">
+                                    <div class="contact-item-title">0905 - 522 - 8311</div>
+                                </div>
+                            </div>
+
+                            <div class="contact-item" role="listitem">
+                                <i class="fab fa-instagram" aria-hidden="true"></i>
+                                <div class="contact-item-text">
+                                    <div class="contact-item-title">hae.drelle</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="left-actions">
+                            <a class="return-btn" href="MistaProject1.html">
+                                <i class="fas fa-arrow-left" aria-hidden="true"></i>
+                                Return
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contacts-panel contacts-panel--right">
+                        <div class="panel-heading">
+                            <i class="fas fa-comment panel-icon" aria-hidden="true"></i>
+                            <h2 class="panel-title">Leave a message</h2>
+                        </div>
+
+                        <form class="message-form" action="#" method="post">
+                            <label class="sr-only" for="firstName">First Name</label>
+                            <input id="firstName" name="firstName" class="form-input" type="text" placeholder="First Name" autocomplete="given-name">
+
+                            <label class="sr-only" for="lastName">Last Name</label>
+                            <input id="lastName" name="lastName" class="form-input" type="text" placeholder="Last Name" autocomplete="family-name">
+
+                            <label class="sr-only" for="email">Email</label>
+                            <input id="email" name="email" class="form-input" type="email" placeholder="Email" autocomplete="email">
+
+                            <label class="sr-only" for="message">Message</label>
+                            <textarea id="message" name="message" class="form-textarea" placeholder="Message" rows="6"></textarea>
+
+                            <button type="submit" class="send-btn">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2026 Sandrel Mista • Built with passion and purpose</p>
+    </footer>
+
+    <!-- Zoom Modal -->
+    <div id="zoomModal" class="zoom-modal" onclick="closeZoom()">
+        <span class="close-zoom">&times;</span>
+        <img class="zoom-img" id="zoomImg">
+    </div>
+
+</body>
+
+<script>
+function openZoom(img) {
+    document.getElementById('zoomModal').style.display = 'block';
+    document.getElementById('zoomImg').src = img.src;
+}
+
+function closeZoom() {
+    document.getElementById('zoomModal').style.display = 'none';
+}
+
+// Close modal when ESC key is pressed
+document.addEventListener('keydown', function(event) {
+    if (event.key === 'Escape') {
+        closeZoom();
+    }
+});
+</script>
+
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MistaSKills</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styleskills.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <img src="logo.png" alt="SM Logo" class="logo-img">
+                <span class="site-title">WELCOME TO MY PAGE</span>
+            </div>
+            <nav>
+                <a href="MistaAboutMe.html" class="nav-link active"><i class="fas fa-user"></i> ABOUT ME</a>
+                <a href="MistaProject1.html" class="nav-link"><i class="fas fa-folder-open"></i> PROJECTS</a>
+                <a href="MistaContacts.html" class="nav-link"><i class="fas fa-phone-alt"></i> CONTACTS</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="about-title-bar">
+        <div class="about-title-bar-inner">
+            <h1 class="about-me-title">About Me</h1>
+        </div>
+    </div>
+
+    <main class="site-main">
+        <div class="main-inner">
+            <div class="about-card">
+                <aside class="sidebar">
+                    <button type="button" class="side-btn" onclick="window.location.href='MistaAboutMe.html'">
+                        <i class="fas fa-user-circle"></i> Biography
+                    </button>
+                    <button type="button" class="side-btn active">
+                        <i class="fas fa-star"></i> Skills
+                    </button>
+                    <button type="button" class="side-btn" onclick="window.location.href='MistaCertificate.html'">
+                        <i class="fas fa-certificate"></i> Certificates
+                    </button>
+                </aside>
+
+                <section class="content-area">
+                    <div class="skills-grid">
+                        <div class="skill-card">
+                            <i class="fas fa-compass"></i>
+                            <span>Independent Work</span>
+                        </div>
+                        <div class="skill-card">
+                            <i class="fas fa-clock"></i>
+                            <span>Work Ethic</span>
+                        </div>
+                        <div class="skill-card">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Resilience</span>
+                        </div>
+                        <div class="skill-card">
+                            <i class="fas fa-check"></i>
+                            <span>Dependability</span>
+                        </div>
+                        <div class="skill-card">
+                            <i class="fas fa-users"></i>
+                            <span>Team Support</span>
+                        </div>
+                    </div>
+                    <div class="button-wrapper">
+                        <button type="button" class="proceed-btn" onclick="window.location.href='MistaProject1.html'">Proceed <span class="proceed-arrow" aria-hidden="true">→</span></button>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sandrel Mista • Built with passion and purpose</p>
+    </footer>
+
+</body>
+
+</html>
